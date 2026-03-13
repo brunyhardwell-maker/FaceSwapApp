@@ -1,0 +1,2 @@
+rootProject.name = "FaceSwapApp"
+include ':app'
